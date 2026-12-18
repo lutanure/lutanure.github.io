@@ -118,6 +118,18 @@
         </div>
     </section>
 
+    <section class="section project-section bg-dark">
+        <div class="container">
+            <h2 data-i18n="resources.h2">Resources</h2>
+            <div class="project-body" style="max-width: 900px; margin: 0 auto;">
+                <div class="project-demo">
+                    <video src="../resources/flow_demo.mov" controls preload="metadata"></video>
+                    <span class="project-demo-label" data-i18n="resources.demo">Live Demo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
@@ -157,6 +169,8 @@
                 'challenges.p1': 'The perimeter rule cut the search down, but on 6 of 52 benchmark inputs (all generated 7×7 or 8×8 boards) the real solution needed a flow to leave the wall and come back. Trying the wall route first while still allowing backtracking avoided those errors at some cost in speed. Smart DFS also failed to scale to an 11×11 puzzle.',
                 'nextsteps.h2': 'Next Steps',
                 'nextsteps.p1': 'For larger boards, I would add connectivity checks that prune states with unreachable cells, empty regions cut off from unfinished flows, or disconnected endpoints. Benchmarking on hundreds of unique-solution puzzles per size and comparing effective branching factors would show whether the smaller search tree justifies the extra cost per state.',
+                'resources.h2': 'Resources',
+                'resources.demo': 'Live Demo',
                 'footer.rights': 'All rights reserved.',
             },
             pt: {
@@ -189,6 +203,8 @@
                 'challenges.p1': 'A regra de perímetro reduziu a busca, mas em 6 de 52 entradas do benchmark (todas tabuleiros gerados de 7×7 ou 8×8) a solução real exigia que um fluxo saísse da borda e voltasse. Testar primeiro o caminho pela borda, ainda permitindo backtracking, evitou esses erros com algum custo de velocidade. A DFS inteligente também não escalou para um quebra-cabeça 11×11.',
                 'nextsteps.h2': 'Próximos Passos',
                 'nextsteps.p1': 'Para tabuleiros maiores, eu adicionaria verificações de conectividade para podar estados com células inalcançáveis, regiões vazias isoladas de fluxos inacabados ou pontas desconectadas. Avaliar centenas de quebra-cabeças com solução única por tamanho e comparar os fatores de ramificação efetivos mostraria se a árvore de busca menor compensa o custo extra por estado.',
+                'resources.h2': 'Recursos',
+                'resources.demo': 'Demo ao Vivo',
                 'footer.rights': 'Todos os direitos reservados.',
             }
         };
