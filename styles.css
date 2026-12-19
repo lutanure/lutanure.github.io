@@ -578,6 +578,13 @@ p {
     display: block;
 }
 
+/* Phone screenshots: let the frame hug the image instead of the whole column */
+.phone-screenshots .screenshot-item img {
+    width: auto;
+    max-width: 100%;
+    max-height: 480px;
+}
+
 .screenshot-caption {
     font-size: 0.875rem;
     color: var(--ink70);
